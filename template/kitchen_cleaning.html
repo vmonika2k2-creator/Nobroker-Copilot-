@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kitchen Cleaning Service in Pune | NoBroker Home Services</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='copilot.css') }}">
 </head>
 <body class="bg-gray-50 text-gray-800" style="font-family: Arial, sans-serif;">
+  <a href="/copilot?room=Kitchen" class="copilot-fab" title="Need help deciding? Launch AI Copilot"><span class="copilot-fab__dot"></span>✦ Need Help? Ask Copilot</a>
 
   <!-- Navbar -->
   <header class="bg-white shadow-sm sticky top-0 z-30">
@@ -387,6 +389,8 @@
   }
 
   init();
+  const requestedService = new URLSearchParams(window.location.search).get('service');
+  if (requestedService) setTimeout(() => showDetails(requestedService), 0);
 </script>
 </body>
 </html>

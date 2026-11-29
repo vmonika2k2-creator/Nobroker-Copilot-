@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "",
+    "room": "Bathroom",
+    "service_id": "tap_leak",
+    "service_name": "Tap Repair",
+    "vote": "up",
+    "comment": ""
+  },
+  {
+    "timestamp": "",
+    "room": "Pooja Room",
+    "service_id": "premium",
+    "service_name": "Premium",
+    "vote": "down",
+    "comment": ""
+  },
+  {
+    "timestamp": "",
+    "room": "Pooja Room",
+    "service_id": "essential",
+    "service_name": "Essential",
+    "vote": "down",
+    "comment": ""
+  },
+  {
+    "timestamp": "",
+    "room": "Living Room",
+    "service_id": "sofa-2",
+    "service_name": "Sofa with Cushion Cleaning",
+    "vote": "up",
+    "comment": ""
+  },
+  {
+    "timestamp": "",
+    "room": "Living Room",
+    "service_id": "sofa-4",
+    "service_name": "Cushion Cleaning",
+    "vote": "up",
+    "comment": ""
+  },
+  {
+    "timestamp": "",
+    "room": "Living Room",
+    "service_id": "sofa-6",
+    "service_name": "Window Cleaning",
+    "vote": "up",
+    "comment": ""
+  },
+  {
+    "timestamp": "",
+    "room": "Living Room",
+    "service_id": "fan_regulator_replace___install",
+    "service_name": "Fan Regulator Replace / Install",
+    "vote": "up",
+    "comment": ""
+  },
+  {
+    "timestamp": "",
+    "room": "Living Room",
+    "service_id": "fan_regulator_replace___install",
+    "service_name": "Fan Regulator Replace / Install",
+    "vote": "up",
+    "comment": ""
+  },
+  {
+    "timestamp": "",
+    "room": "Living Room",
+    "service_id": "sofa-2",
+    "service_name": "Sofa with Cushion Cleaning",
+    "vote": "up",
+    "comment": ""
+  }
+]

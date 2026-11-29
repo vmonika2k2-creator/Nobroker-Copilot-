@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nearby market estimate · NoBroker Copilot</title><link rel="stylesheet" href="{{ url_for('static', filename='copilot.css') }}"></head>
+<body><header class="cp-topbar"><div class="cp-brand">NOBROKER <small>Copilot · Nearby market estimate</small></div><a href="/copilot?resume=1" class="cp-btn-ghost">← Back to Copilot</a></header>
+<main class="cp-estimate-page"><p class="cp-eyebrow">Copilot estimate page</p><h1 class="cp-heading">A calmer nearby-market estimate</h1><p class="cp-lead">This is a planning range for the individual services you selected. It is not a final quote.</p><div id="estimateState" class="cp-loading"><div class="spinner"></div>Calculating…</div><section id="estimateContent" hidden><div class="cp-market-total"><span>Estimated nearby-market range</span><strong id="marketRange">₹–</strong><small id="marketNote"></small></div><div class="cp-method-card"><strong>How this estimate is calculated</strong><p id="marketMethod"></p><p>Final cost still depends on inspection, access, parts, materials and safety conditions.</p></div><div id="marketItems" class="cp-estimate-items"></div><a href="/copilot?resume=1" class="cp-btn-primary">← Review checklist</a></section></main>
+<script>
+async function loadEstimate(){
+  const selected=JSON.parse(sessionStorage.getItem('copilot_estimate_selection')||'[]');
+  if(!selected.length){document.getElementById('estimateState').innerHTML='<div class="cp-input-required"><strong>No services selected.</strong><p>Return to Copilot and select at least one service.</p></div>';return;}
+  const res=await fetch('/api/copilot/market-estimate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({services:selected})});
+  const data=await res.json();
+  document.getElementById('marketRange').textContent='₹'+Number(data.total_low).toLocaleString('en-IN')+' – ₹'+Number(data.total_high).toLocaleString('en-IN');
+  document.getElementById('marketNote').textContent=data.note; document.getElementById('marketMethod').textContent=data.method;
+  document.getElementById('marketItems').innerHTML=data.line_items.map(item=>`<article class="cp-estimate-item"><div class="cp-estimate-item__head"><div><a class="cp-estimate-item__title" href="${item.detail_url||'/'}" target="_blank">${item.name} ↗</a><div class="cp-estimate-item__room">${item.room} · ${item.category}</div></div><div class="cp-estimate-item__price">₹${Number(item.market_price).toLocaleString('en-IN')}</div></div><div class="cp-estimate-item__why">${item.why||'Selected from your Copilot checklist.'}</div><div class="cp-estimate-item__body"><div class="cp-covers"><h4>What it covers</h4><ul>${(item.covers||[]).slice(0,4).map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="cp-no-covers"><h4>Confirm separately</h4><ul>${(item.doesnt||[]).slice(0,3).map(x=>`<li>${x}</li>`).join('')}</ul></div></div></article>`).join('');
+  document.getElementById('estimateState').hidden=true; document.getElementById('estimateContent').hidden=false;
+}
+loadEstimate();
+</script></body></html>

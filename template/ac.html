@@ -5,8 +5,10 @@
   <meta name="description" content="Book AC repair and maintenance in Pune with verified technicians, transparent prices and convenient online booking.">
   <title>AC Repair in Pune | Book Online | NoBroker</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='ac.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='copilot.css') }}">
 </head>
 <body>
+  <a href="/copilot?room=Bedroom" class="copilot-fab" title="Need help deciding? Launch AI Copilot"><span class="copilot-fab__dot"></span>✦ Need Help? Ask Copilot</a>
   <header class="topbar"><a class="brand" href="/" aria-label="NoBroker home"><strong>NoBroker</strong><span>Home Services</span></a><nav><button class="location" type="button">Pune⌄</button><button type="button" data-bookings>▤ My Bookings <span id="bookingCount">0</span></button><button type="button" data-booking="AC Service consultation">Sign up</button><button class="cart-trigger" type="button" data-cart>🛒 Cart <b id="cartCount">0</b></button></nav></header>
   <section class="hero"><div class="hero-inner">
     <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search AC services" aria-label="Search AC services"><kbd>Ctrl K</kbd></label>

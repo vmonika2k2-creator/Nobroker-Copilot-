@@ -6,8 +6,10 @@
   <title>Home Appliance Services | Book Online | NoBroker</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='ac.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='appliances.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='copilot.css') }}">
 </head>
 <body>
+  <a href="/copilot?room=Kitchen" class="copilot-fab" title="Need help deciding? Launch AI Copilot"><span class="copilot-fab__dot"></span>✦ Need Help? Ask Copilot</a>
   <header class="topbar"><a class="brand" href="/" aria-label="NoBroker home"><strong>NoBroker</strong><span>Home Services</span></a><nav><button class="location" type="button">Bangalore</button><button type="button" data-bookings>▤ My Bookings <span id="bookingCount">0</span></button><button type="button" data-booking="Appliance service consultation">Sign up</button><button class="cart-trigger" type="button" data-cart>🛒 Cart <b id="cartCount">0</b></button></nav></header>
   <section class="hero appliance-hero"><div class="hero-inner">
     <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search appliance services" aria-label="Search appliance services"><kbd>Ctrl K</kbd></label>

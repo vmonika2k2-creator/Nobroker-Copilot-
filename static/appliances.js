@@ -145,5 +145,7 @@
     }), { rootMargin: '-18% 0px -72% 0px' });
     document.querySelectorAll('[data-category]').forEach(section => observer.observe(section));
   }
+  const requestedService = new URLSearchParams(window.location.search).get('service');
+  if (requestedService) document.querySelector(`[data-details="${CSS.escape(requestedService)}"]`)?.click();
 })();
 
