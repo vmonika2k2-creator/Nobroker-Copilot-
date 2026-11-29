@@ -1,2 +1,7 @@
 __pycache__/
-.python_deps/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
