@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent console</title><link rel="stylesheet" href="styles.css">
+<body><div class="wrap"><h1>Human handover queue</h1><p class="sub">Urgent first. Each ticket carries the customer's answers and the last messages, so nobody repeats themselves. Resolving with a corrected category teaches the router (semi-supervised seed labels).</p>
+<label class="field"><span>Agent key</span><input id="k" type="password" autocomplete="off"></label><button class="btn" id="load">Load tickets</button><div id="list" style="margin-top:20px"></div></div>
+<script>
+const $=s=>document.querySelector(s),esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const H=()=>({"X-Agent-Key":$("#k").value,"Content-Type":"application/json"});
+async function load(){const r=await fetch("/api/agent/tickets",{headers:H()});if(!r.ok){$("#list").textContent="Wrong key or server error.";return}
+ const t=await r.json();$("#list").innerHTML=t.length?t.map(x=>`<div class="card ${x.priority==="urgent"?"urgent":""}"><b>${esc(x.id)}</b> · ${esc(x.priority)} · ${esc(x.reason)}<br><small>${esc(x.summary.need||"")} ${esc(JSON.stringify(x.summary.slots))}</small>
+ <div class="bubble">${(x.summary.transcript||[]).map(m=>esc(m.who)+": "+esc(m.text)).join("\n")}</div><small>Contact: ${esc(JSON.stringify(x.contact))}</small>
+ <p><select id="c_${x.id}"><option value="">Category was right</option>${["washing_machine","ac","fridge","microwave","purifier","cooler","deep_cleaning","small_jobs","plumbing"].map(c=>`<option>${c}</option>`).join("")}</select>
+ <input id="n_${x.id}" placeholder="Resolution note"> <button class="btn" data-id="${x.id}">Resolve</button></p></div>`).join(""):"No open tickets."}
+document.addEventListener("click",async e=>{if(e.target.id==="load")return load();const id=e.target.dataset.id;if(!id)return;
+ await fetch(`/api/agent/tickets/${id}/resolve`,{method:"POST",headers:H(),body:JSON.stringify({note:$("#n_"+id).value,correct_category:$("#c_"+id).value||null})});load()});
+</script></body></html>

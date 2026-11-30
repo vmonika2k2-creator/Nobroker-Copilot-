@@ -1,0 +1,108 @@
+[
+ {
+  "q": "Do I need to provide cleaning supplies or equipment?",
+  "a": "No. Professionals come fully equipped with all supplies and tools.",
+  "k": [
+   "supplies",
+   "equipment",
+   "bring",
+   "cleaning materials"
+  ]
+ },
+ {
+  "q": "Can I reschedule or cancel?",
+  "a": "Yes, through the app or website before the scheduled time. Cancellation charges may apply, and the amount is confirmed in the app.",
+  "k": [
+   "cancel",
+   "reschedule",
+   "postpone",
+   "change slot"
+  ]
+ },
+ {
+  "q": "Will cleaners move furniture?",
+  "a": "Light furniture is moved for better cleaning. Heavy furniture should be cleared in advance.",
+  "k": [
+   "move furniture",
+   "heavy furniture"
+  ]
+ },
+ {
+  "q": "What if I am not satisfied?",
+  "a": "Contact support within 24 hours and the team will help.",
+  "k": [
+   "not satisfied",
+   "unhappy",
+   "24 hours"
+  ]
+ },
+ {
+  "q": "How often should I book deep cleaning?",
+  "a": "Every 2 to 3 months.",
+  "k": [
+   "how often",
+   "frequency"
+  ]
+ },
+ {
+  "q": "Will my bathroom be sanitized?",
+  "a": "Yes, disinfectants are used so the bathroom is hygienic and germ-free.",
+  "k": [
+   "sanitize",
+   "sanitized",
+   "germ"
+  ]
+ },
+ {
+  "q": "Are cleaning agents eco-friendly?",
+  "a": "Yes, non-toxic and eco-friendly products wherever possible.",
+  "k": [
+   "eco",
+   "chemicals",
+   "non-toxic"
+  ]
+ },
+ {
+  "q": "Is it safe for pets and kids?",
+  "a": "Yes, child-safe and pet-friendly solutions are used.",
+  "k": [
+   "pet",
+   "pets",
+   "kids",
+   "child",
+   "children",
+   "dog"
+  ]
+ },
+ {
+  "q": "Is the check-up fee refunded?",
+  "a": "For washing machine, fridge, microwave and purifier check-ups, the fee is adjusted in the final bill if you approve the repair. This is not stated for AC services.",
+  "k": [
+   "check-up fee",
+   "checkup fee",
+   "inspection fee",
+   "visit fee",
+   "refunded",
+   "adjusted"
+  ]
+ },
+ {
+  "q": "Can I pay the technician in cash?",
+  "a": "Please pay inside the NoBroker app. Warranty and accidental-damage cover do not apply to payments made outside it.",
+  "k": [
+   "cash",
+   "pay technician",
+   "pay directly",
+   "offline payment"
+  ]
+ },
+ {
+  "q": "What does the warranty cover?",
+  "a": "Warranty applies to replaced parts (and the service itself where stated). Inspection and minor repairs carry 0 days. Customer-supplied parts carry no warranty.",
+  "k": [
+   "warranty",
+   "guarantee"
+  ],
+  "generic": true
+ }
+]

@@ -1,0 +1,3 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+anthropic>=0.40        # optional at runtime: without ANTHROPIC_API_KEY the copilot runs rules-only

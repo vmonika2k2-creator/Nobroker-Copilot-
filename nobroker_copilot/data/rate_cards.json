@@ -1,0 +1,290 @@
+{
+ "wm_top": {
+  "spin": [
+   [
+    "Spin timer",
+    450
+   ],
+   [
+    "Lid or magnet switch",
+    450
+   ],
+   [
+    "Hub (flange)",
+    1000
+   ],
+   [
+    "AC drain motor",
+    1300
+   ],
+   [
+    "DC drain motor",
+    1400
+   ],
+   [
+    "Clutch assembly",
+    3450
+   ],
+   [
+    "Whirlpool TSP",
+    4250
+   ]
+  ],
+  "wash": [
+   [
+    "V belt",
+    300
+   ],
+   [
+    "Capacitor",
+    450
+   ],
+   [
+    "Wash timer",
+    750
+   ],
+   [
+    "Main motor",
+    1950
+   ]
+  ],
+  "leakage": [
+   [
+    "Inner drain hose",
+    300
+   ],
+   [
+    "Drain bellow",
+    280
+   ],
+   [
+    "Drain case assembly",
+    850
+   ],
+   [
+    "Drain valve assembly",
+    1400
+   ]
+  ],
+  "power": [
+   [
+    "LVT",
+    650
+   ],
+   [
+    "PCB repair",
+    1575
+   ],
+   [
+    "Inverter PCB repair",
+    2100
+   ]
+  ]
+ },
+ "wm_front": {
+  "spin": [
+   [
+    "Drain pump assembly",
+    1350
+   ],
+   [
+    "DC drain pump motor",
+    2100
+   ],
+   [
+    "Shocker set (2 pcs)",
+    1550
+   ],
+   [
+    "Complete tub and drum assembly",
+    5850
+   ]
+  ],
+  "wash": [
+   [
+    "Capacitor",
+    150
+   ],
+   [
+    "V belt",
+    800
+   ],
+   [
+    "Door lock",
+    1350
+   ],
+   [
+    "Universal motor",
+    4000
+   ]
+  ],
+  "leakage": [
+   [
+    "Drain cleaning",
+    250
+   ],
+   [
+    "Front tub",
+    2150
+   ]
+  ],
+  "power": [
+   [
+    "LVT",
+    625
+   ],
+   [
+    "PCB repair",
+    2600
+   ]
+  ],
+  "noise": [
+   [
+    "Drum bearing/oil seal with cleaning",
+    2500
+   ],
+   [
+    "Flange shaft tri-angle",
+    2450
+   ]
+  ]
+ },
+ "wm_semi": {
+  "spin": [
+   [
+    "Spin lid switch",
+    300
+   ],
+   [
+    "Brake shoe",
+    200
+   ],
+   [
+    "Spin motor",
+    1850
+   ]
+  ],
+  "wash": [
+   [
+    "Wash timer",
+    750
+   ],
+   [
+    "Capacitor",
+    450
+   ],
+   [
+    "Wash motor",
+    1700
+   ]
+  ],
+  "leakage": [
+   [
+    "Drain valve assembly",
+    400
+   ],
+   [
+    "Drain bellow",
+    250
+   ]
+  ],
+  "power": [
+   [
+    "PCB repair",
+    950
+   ]
+  ]
+ },
+ "fridge": {
+  "cooling": [
+   [
+    "Capacitor",
+    150
+   ],
+   [
+    "Relay",
+    350
+   ],
+   [
+    "Gas charge",
+    1400
+   ],
+   [
+    "Thermostat",
+    690
+   ],
+   [
+    "Compressor, single door",
+    3200
+   ]
+  ],
+  "door": [
+   [
+    "Door gasket with magnet",
+    1000
+   ],
+   [
+    "Door lock",
+    140
+   ]
+  ]
+ },
+ "purifier": {
+  "flow": [
+   [
+    "Sediment filter",
+    250
+   ],
+   [
+    "Pre-carbon",
+    250
+   ],
+   [
+    "Booster pump 75 GPD",
+    1750
+   ],
+   [
+    "RO membrane",
+    875
+   ]
+  ],
+  "taste": [
+   [
+    "Post-carbon",
+    325
+   ],
+   [
+    "UV lamp 11 W",
+    275
+   ],
+   [
+    "Spun filter",
+    180
+   ]
+  ]
+ },
+ "ac": {
+  "parts": [
+   [
+    "Capacitor",
+    250
+   ],
+   [
+    "Sensor",
+    350
+   ],
+   [
+    "Drain pipe adjust",
+    50
+   ],
+   [
+    "Gas charging (up to 2 ton)",
+    3000
+   ],
+   [
+    "Outdoor fan motor",
+    1800
+   ]
+  ]
+ }
+}

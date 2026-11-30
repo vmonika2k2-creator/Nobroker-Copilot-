@@ -1,0 +1,335 @@
+{
+ "groups": [
+  "Popular",
+  "Drilling",
+  "Doors and hinges",
+  "Cupboards",
+  "Curtain rods",
+  "Electrical",
+  "TV and audio",
+  "Furniture assembly"
+ ],
+ "popular": [
+  "Wall drill (per hole)",
+  "Curtain rod installation (labour only)",
+  "Regular switch replacement",
+  "TV install, 43 to 54 in",
+  "Single bed assembly (no storage)",
+  "Cupboard hinge repair (up to 2 hinges)"
+ ],
+ "items": [
+  {
+   "id": "J000",
+   "group": "Drilling",
+   "name": "Wall drill (per hole)",
+   "price": 71
+  },
+  {
+   "id": "J001",
+   "group": "Drilling",
+   "name": "Tile drill (per hole)",
+   "price": 82
+  },
+  {
+   "id": "J002",
+   "group": "Drilling",
+   "name": "Ceiling drill (per hole)",
+   "price": 92
+  },
+  {
+   "id": "J003",
+   "group": "Doors and hinges",
+   "name": "Wooden door repair (alignment, sanding, jam)",
+   "price": 193
+  },
+  {
+   "id": "J004",
+   "group": "Doors and hinges",
+   "name": "Sliding door repair (bearings)",
+   "price": 290
+  },
+  {
+   "id": "J005",
+   "group": "Doors and hinges",
+   "name": "Door closure install",
+   "price": 174
+  },
+  {
+   "id": "J006",
+   "group": "Doors and hinges",
+   "name": "Hinge repair",
+   "price": 187
+  },
+  {
+   "id": "J007",
+   "group": "Doors and hinges",
+   "name": "Hinge replace",
+   "price": 255
+  },
+  {
+   "id": "J008",
+   "group": "Doors and hinges",
+   "name": "Wooden door installation (frame excluded)",
+   "price": 775
+  },
+  {
+   "id": "J009",
+   "group": "Doors and hinges",
+   "name": "Peephole, stopper, chain or magnet install",
+   "price": 120
+  },
+  {
+   "id": "J010",
+   "group": "Cupboards",
+   "name": "Cupboard hinge repair (up to 2 hinges)",
+   "price": 96
+  },
+  {
+   "id": "J011",
+   "group": "Cupboards",
+   "name": "Cupboard sliding door repair",
+   "price": 261
+  },
+  {
+   "id": "J012",
+   "group": "Cupboards",
+   "name": "Cupboard handle (not steel)",
+   "price": 86
+  },
+  {
+   "id": "J013",
+   "group": "Cupboards",
+   "name": "Lock repair or install",
+   "price": 139
+  },
+  {
+   "id": "J014",
+   "group": "Cupboards",
+   "name": "Wooden shelf (up to 2 ft)",
+   "price": 145
+  },
+  {
+   "id": "J015",
+   "group": "Curtain rods",
+   "name": "Curtain rod installation (labour only)",
+   "price": 145
+  },
+  {
+   "id": "J016",
+   "group": "Curtain rods",
+   "name": "Shower curtain rod",
+   "price": 145
+  },
+  {
+   "id": "J017",
+   "group": "Curtain rods",
+   "name": "Towel rod or bath fitting",
+   "price": 96
+  },
+  {
+   "id": "J018",
+   "group": "Curtain rods",
+   "name": "Blind fitting, non-motorised",
+   "price": 145
+  },
+  {
+   "id": "J019",
+   "group": "Curtain rods",
+   "name": "Blind fitting, motorised",
+   "price": 193
+  },
+  {
+   "id": "J020",
+   "group": "Electrical",
+   "name": "Regular switch replacement",
+   "price": 72
+  },
+  {
+   "id": "J021",
+   "group": "Electrical",
+   "name": "Regular switch install",
+   "price": 91
+  },
+  {
+   "id": "J022",
+   "group": "Electrical",
+   "name": "Fan repair",
+   "price": 145
+  },
+  {
+   "id": "J023",
+   "group": "Electrical",
+   "name": "Fan replacement",
+   "price": 222
+  },
+  {
+   "id": "J024",
+   "group": "Electrical",
+   "name": "Ceiling fan installation",
+   "price": 145
+  },
+  {
+   "id": "J025",
+   "group": "Electrical",
+   "name": "Regular socket install",
+   "price": 91
+  },
+  {
+   "id": "J026",
+   "group": "Electrical",
+   "name": "MCB fuse replacement",
+   "price": 145
+  },
+  {
+   "id": "J027",
+   "group": "Electrical",
+   "name": "Doorbell install",
+   "price": 96
+  },
+  {
+   "id": "J028",
+   "group": "Electrical",
+   "name": "Fan regulator replace",
+   "price": 82
+  },
+  {
+   "id": "J029",
+   "group": "TV and audio",
+   "name": "TV install, under 30 in",
+   "price": 380
+  },
+  {
+   "id": "J030",
+   "group": "TV and audio",
+   "name": "TV install, 30 to 42 in",
+   "price": 482
+  },
+  {
+   "id": "J031",
+   "group": "TV and audio",
+   "name": "TV install, 43 to 54 in",
+   "price": 683
+  },
+  {
+   "id": "J032",
+   "group": "TV and audio",
+   "name": "TV install, 55 to 70 in (helper required)",
+   "price": 879
+  },
+  {
+   "id": "J033",
+   "group": "TV and audio",
+   "name": "TV install, over 70 in (helper required)",
+   "price": 1858
+  },
+  {
+   "id": "J034",
+   "group": "TV and audio",
+   "name": "Sound bar install",
+   "price": 188
+  },
+  {
+   "id": "J035",
+   "group": "TV and audio",
+   "name": "Home theatre, up to 4 items",
+   "price": 235
+  },
+  {
+   "id": "J036",
+   "group": "Furniture assembly",
+   "name": "Single bed assembly (no storage)",
+   "price": 436
+  },
+  {
+   "id": "J037",
+   "group": "Furniture assembly",
+   "name": "Single bed with storage",
+   "price": 533
+  },
+  {
+   "id": "J038",
+   "group": "Furniture assembly",
+   "name": "Double bed assembly",
+   "price": 581
+  },
+  {
+   "id": "J039",
+   "group": "Furniture assembly",
+   "name": "Double bed with storage",
+   "price": 872
+  },
+  {
+   "id": "J040",
+   "group": "Furniture assembly",
+   "name": "Wardrobe, 2 door",
+   "price": 824
+  },
+  {
+   "id": "J041",
+   "group": "Furniture assembly",
+   "name": "Sofa, 3 seater",
+   "price": 727
+  },
+  {
+   "id": "J042",
+   "group": "Furniture assembly",
+   "name": "Study table",
+   "price": 436
+  },
+  {
+   "id": "J043",
+   "group": "Furniture assembly",
+   "name": "Dining table with 4 chairs",
+   "price": 969
+  },
+  {
+   "id": "J044",
+   "group": "Furniture assembly",
+   "name": "Bookshelf, 6 shelves",
+   "price": 387
+  },
+  {
+   "id": "J045",
+   "group": "Furniture assembly",
+   "name": "Shoe cabinet, 3 compartments",
+   "price": 339
+  },
+  {
+   "id": "J046",
+   "group": "Furniture assembly",
+   "name": "IKEA bed, single",
+   "price": 484
+  },
+  {
+   "id": "J047",
+   "group": "Furniture assembly",
+   "name": "IKEA bed, single with storage",
+   "price": 533
+  },
+  {
+   "id": "J048",
+   "group": "Furniture assembly",
+   "name": "IKEA bed, double",
+   "price": 549
+  },
+  {
+   "id": "J049",
+   "group": "Furniture assembly",
+   "name": "IKEA bed, double with storage",
+   "price": 901
+  }
+ ],
+ "warranty": "30-day warranty on each service.",
+ "excludes": [
+  "Parts and fixtures: charges cover labour only",
+  "Heavy-duty fixtures such as fan hooks or TV mounts (you provide them)",
+  "Locks and major parts (you provide them)",
+  "New wiring over 2 m, wall cutting, civil work"
+ ],
+ "keep_ready": [
+  "A ladder or stool where needed",
+  "Items to install: rods, shelves, switches, locks",
+  "Clear space around the work area",
+  "Basic screws and wall plugs are brought for drilling"
+ ]
+}

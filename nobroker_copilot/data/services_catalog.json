@@ -1,0 +1,974 @@
+[
+ {
+  "id": "WM-CHECK-TOP",
+  "category": "washing_machine",
+  "name": "Top Load Washing Machine Check-up",
+  "variants": [
+   {
+    "label": "Top load (fully automatic)",
+    "price": 199
+   }
+  ],
+  "warranty": {
+   "parts_days": 180,
+   "service_days": 0,
+   "note": "180 days on replaced parts with a free revisit. 0 days on inspection and minor repairs."
+  },
+  "adjusted_in_bill": true,
+  "includes": [
+   "Full diagnosis of the machine",
+   "Repair quote for your approval",
+   "Parts at rate card, only after you approve",
+   "Accidental damage cover up to ₹10,000"
+  ],
+  "excludes": [
+   "Cleaning or servicing of the machine",
+   "Carpentry, plumbing or electrical work",
+   "Failures of parts other than the replaced one",
+   "Payments made outside the app (no warranty)"
+  ],
+  "keep_ready": [
+   "Space around the machine, drum empty",
+   "A tap and a power point nearby",
+   "Photos of the problem, if you have them"
+  ],
+  "synonyms": [
+   "washing machine",
+   "top load",
+   "washer",
+   "drum"
+  ],
+  "kind": "checkup",
+  "rating": 4.8,
+  "rating_count": "13.3K+",
+  "labour_rule": "Labour up to ₹299 may apply on repair.",
+  "rate_card": "wm_top"
+ },
+ {
+  "id": "WM-CHECK-FRONT",
+  "category": "washing_machine",
+  "name": "Front Load Washing Machine Check-up",
+  "variants": [
+   {
+    "label": "Front load (fully automatic)",
+    "price": 199
+   }
+  ],
+  "warranty": {
+   "parts_days": 180,
+   "service_days": 0,
+   "note": "180 days on replaced parts with a free revisit. 0 days on inspection and minor repairs."
+  },
+  "adjusted_in_bill": true,
+  "includes": [
+   "Full diagnosis of the machine",
+   "Repair quote for your approval",
+   "Parts at rate card, only after you approve",
+   "Accidental damage cover up to ₹10,000"
+  ],
+  "excludes": [
+   "Cleaning or servicing of the machine",
+   "Carpentry, plumbing or electrical work",
+   "Failures of parts other than the replaced one",
+   "Payments made outside the app (no warranty)"
+  ],
+  "keep_ready": [
+   "Space around the machine, drum empty",
+   "A tap and a power point nearby",
+   "Photos of the problem, if you have them"
+  ],
+  "synonyms": [
+   "front load",
+   "washing machine"
+  ],
+  "kind": "checkup",
+  "rating": 4.8,
+  "rating_count": "13.3K+",
+  "labour_rule": "Labour up to ₹299 may apply on repair.",
+  "rate_card": "wm_front"
+ },
+ {
+  "id": "WM-CHECK-SEMI",
+  "category": "washing_machine",
+  "name": "Semi-automatic Washing Machine Check-up",
+  "variants": [
+   {
+    "label": "Semi-automatic",
+    "price": 199
+   }
+  ],
+  "warranty": {
+   "parts_days": 180,
+   "service_days": 0,
+   "note": "180 days on replaced parts with a free revisit. 0 days on inspection and minor repairs."
+  },
+  "adjusted_in_bill": true,
+  "includes": [
+   "Full diagnosis of the machine",
+   "Repair quote for your approval",
+   "Parts at rate card, only after you approve",
+   "Accidental damage cover up to ₹10,000"
+  ],
+  "excludes": [
+   "Cleaning or servicing of the machine",
+   "Carpentry, plumbing or electrical work",
+   "Failures of parts other than the replaced one",
+   "Payments made outside the app (no warranty)"
+  ],
+  "keep_ready": [
+   "Space around the machine, drum empty",
+   "A tap and a power point nearby",
+   "Photos of the problem, if you have them"
+  ],
+  "synonyms": [
+   "semi automatic",
+   "twin tub",
+   "washing machine"
+  ],
+  "kind": "checkup",
+  "rating": 4.8,
+  "rating_count": "13.3K+",
+  "labour_rule": "Labour up to ₹299 may apply on repair.",
+  "rate_card": "wm_semi"
+ },
+ {
+  "id": "WM-INSTALL",
+  "category": "washing_machine",
+  "name": "Washing Machine Installation",
+  "variants": [
+   {
+    "label": "One machine",
+    "price": 359
+   }
+  ],
+  "warranty": {
+   "service_days": 30,
+   "parts_days": null,
+   "note": "30-day installation warranty covering water leakage, with a free revisit."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Placement, connections, levelling and a test cycle"
+  ],
+  "excludes": [],
+  "keep_ready": [],
+  "synonyms": [
+   "install washing machine",
+   "move washing machine",
+   "shift washing machine"
+  ],
+  "kind": "install",
+  "rating": 4.84
+ },
+ {
+  "id": "FR-CHECK",
+  "category": "fridge",
+  "name": "Single Door Fridge Check-Up",
+  "variants": [
+   {
+    "label": "Single door",
+    "price": 193
+   }
+  ],
+  "warranty": {
+   "parts_days": 180,
+   "service_days": 0,
+   "note": "180 days on replaced parts and gas charging, with a free revisit."
+  },
+  "adjusted_in_bill": true,
+  "includes": [],
+  "excludes": [
+   "Cleaning or servicing",
+   "Electrical work",
+   "Double-door and side-by-side fridges (not listed)"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "fridge",
+   "refrigerator",
+   "freezer",
+   "single door"
+  ],
+  "kind": "checkup",
+  "rating": 4.82,
+  "rating_count": "3.6K+",
+  "labour_rule": "Labour up to ₹299 may apply.",
+  "rate_card": "fridge"
+ },
+ {
+  "id": "MW-CHECK",
+  "category": "microwave",
+  "name": "Microwave Check-Up",
+  "variants": [
+   {
+    "label": "Microwave",
+    "price": 199
+   }
+  ],
+  "warranty": {
+   "parts_days": 180,
+   "service_days": 0,
+   "note": "180 days on replaced parts with a free revisit."
+  },
+  "adjusted_in_bill": true,
+  "includes": [],
+  "excludes": [
+   "OTG and commercial ovens"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "microwave",
+   "not heating"
+  ],
+  "kind": "checkup",
+  "rating": 4.8,
+  "rating_count": "2.4K+",
+  "labour_rule": "Labour up to ₹299 may apply."
+ },
+ {
+  "id": "WP-CHECK",
+  "category": "purifier",
+  "name": "Water Purifier Check-Up",
+  "variants": [
+   {
+    "label": "Check-up",
+    "price": 299
+   }
+  ],
+  "warranty": {
+   "parts_days": 180,
+   "service_days": 0,
+   "note": "180 days on replaced parts, 60 days on filters and membrane, 0 days on inspection."
+  },
+  "adjusted_in_bill": true,
+  "includes": [],
+  "excludes": [
+   "Carpentry, plumbing, electrical work"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "water purifier",
+   "ro",
+   "aquaguard",
+   "kent",
+   "livpure",
+   "pureit",
+   "low flow",
+   "bad taste"
+  ],
+  "kind": "checkup",
+  "rating": 4.75,
+  "rating_count": "4.1K+",
+  "labour_rule": "Labour up to ₹299 for repairs.",
+  "rate_card": "purifier"
+ },
+ {
+  "id": "WP-REGULAR",
+  "category": "purifier",
+  "name": "Water Purifier Regular Service",
+  "variants": [
+   {
+    "label": "Regular",
+    "price": 1259
+   }
+  ],
+  "warranty": {
+   "parts_days": 180,
+   "service_days": 60,
+   "note": "60 days on filters. Membrane not included."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Spun, sediment, pre-carbon and post-carbon filters"
+  ],
+  "excludes": [],
+  "keep_ready": [],
+  "synonyms": [
+   "ro service",
+   "filter change",
+   "purifier service"
+  ],
+  "kind": "service",
+  "rating": 4.84
+ },
+ {
+  "id": "WP-FULL",
+  "category": "purifier",
+  "name": "Water Purifier Full Service",
+  "variants": [
+   {
+    "label": "Full",
+    "price": 2499
+   }
+  ],
+  "warranty": {
+   "parts_days": 180,
+   "service_days": 60,
+   "note": "60 days on filters and membrane."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Regular service filters plus membrane"
+  ],
+  "excludes": [],
+  "keep_ready": [],
+  "synonyms": [
+   "membrane",
+   "ro full service"
+  ],
+  "kind": "service",
+  "rating": 4.7
+ },
+ {
+  "id": "WP-INSTALL",
+  "category": "purifier",
+  "name": "Water Purifier Installation",
+  "variants": [
+   {
+    "label": "Install",
+    "price": 419
+   }
+  ],
+  "warranty": {
+   "service_days": 30,
+   "parts_days": null,
+   "note": "30-day warranty."
+  },
+  "adjusted_in_bill": false,
+  "includes": [],
+  "excludes": [
+   "Internal or tap leakage"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "install purifier"
+  ],
+  "kind": "install",
+  "rating": 4.8,
+  "rating_count": "5.6K+"
+ },
+ {
+  "id": "WP-UNINSTALL",
+  "category": "purifier",
+  "name": "Water Purifier Uninstallation",
+  "variants": [
+   {
+    "label": "Uninstall",
+    "price": 359
+   }
+  ],
+  "warranty": {
+   "service_days": 0,
+   "parts_days": null,
+   "note": "No warranty."
+  },
+  "adjusted_in_bill": false,
+  "includes": [],
+  "excludes": [],
+  "keep_ready": [],
+  "synonyms": [
+   "remove purifier",
+   "uninstall purifier"
+  ],
+  "kind": "uninstall",
+  "rating": 4.87
+ },
+ {
+  "id": "CO-CHECK",
+  "category": "cooler",
+  "name": "Air Cooler Check-Up",
+  "variants": [
+   {
+    "label": "Check-up",
+    "price": 249
+   }
+  ],
+  "warranty": {
+   "service_days": 30,
+   "parts_days": null,
+   "note": "30 days."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Visual and functional inspection",
+   "Noise, leakage and wiring checks",
+   "Written report"
+  ],
+  "excludes": [
+   "Repairs and parts (billed separately)"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "cooler",
+   "air cooler",
+   "desert cooler"
+  ],
+  "kind": "checkup",
+  "rating": 4.67,
+  "rating_count": "74"
+ },
+ {
+  "id": "CO-FULL",
+  "category": "cooler",
+  "name": "Air Cooler Full Service",
+  "variants": [
+   {
+    "label": "Full service",
+    "price": 599
+   }
+  ],
+  "warranty": {
+   "service_days": 30,
+   "parts_days": null,
+   "note": "30 days."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Cleaning of pads, tank and blades",
+   "Inspection of pump, motor, fan and wiring",
+   "Dust removal, testing and clean-up"
+  ],
+  "excludes": [
+   "Major motor rewinding (charged separately)"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "cooler service",
+   "summer cooler"
+  ],
+  "kind": "service",
+  "rating": 4.79,
+  "rating_count": "43"
+ },
+ {
+  "id": "AC-PREMIUM",
+  "category": "ac",
+  "name": "Premium AC Service (jet spray)",
+  "variants": [
+   {
+    "label": "Split AC",
+    "price": 429
+   },
+   {
+    "label": "Window AC",
+    "price": 429
+   }
+  ],
+  "warranty": {
+   "service_days": 10,
+   "parts_days": null,
+   "note": "10 days. Covers water leakage and a free revisit."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Indoor and outdoor jet spray (outdoor only if easily accessible)",
+   "Free inspection and cooling-efficiency check",
+   "Gas refill only if required and approved"
+  ],
+  "excludes": [
+   "Spare parts, gas charging and indoor reinstallation (charged separately)",
+   "Pre-existing issues"
+  ],
+  "keep_ready": [
+   "Bucket, water, power point and ladder"
+  ],
+  "synonyms": [
+   "ac service",
+   "ac cleaning",
+   "ac servicing",
+   "jet wash"
+  ],
+  "kind": "service",
+  "rating": 4.71,
+  "rating_count": "82K+",
+  "labour_rule": "₹399 labour on listed spares, capped at ₹399 per AC.",
+  "rate_card": "ac"
+ },
+ {
+  "id": "AC-FOAM",
+  "category": "ac",
+  "name": "Foam Blast AC Service",
+  "variants": [
+   {
+    "label": "Split AC",
+    "price": 669
+   },
+   {
+    "label": "Window AC",
+    "price": 649
+   }
+  ],
+  "warranty": {
+   "service_days": 10,
+   "parts_days": null,
+   "note": "10 days. Covers water leakage and a free revisit."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Foam plus jet spray indoors, a deeper clean than Premium",
+   "Free inspection and cooling-efficiency check"
+  ],
+  "excludes": [
+   "Gas charging",
+   "Spare parts and reinstallation (charged separately)",
+   "Pre-existing issues"
+  ],
+  "keep_ready": [
+   "Bucket, water, power point and ladder"
+  ],
+  "synonyms": [
+   "foam blast",
+   "foam service",
+   "deep ac clean"
+  ],
+  "kind": "service",
+  "rating": 4.79,
+  "rating_count": "72.4K+",
+  "labour_rule": "₹399 labour on listed spares, capped at ₹399 per AC.",
+  "rate_card": "ac"
+ },
+ {
+  "id": "AC-ANTIRUST",
+  "category": "ac",
+  "name": "Anti-Rust AC Service",
+  "variants": [
+   {
+    "label": "Split AC",
+    "price": 679
+   },
+   {
+    "label": "Window AC",
+    "price": 679
+   }
+  ],
+  "warranty": {
+   "service_days": 10,
+   "parts_days": null,
+   "note": "10 days."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Anti-rust spray on the cooling coil"
+  ],
+  "excludes": [
+   "Outdoor cleaning if not accessible"
+  ],
+  "keep_ready": [
+   "Bucket, water, power point and ladder",
+   "Keep the AC off for at least 1 hour afterwards"
+  ],
+  "synonyms": [
+   "anti rust",
+   "rust"
+  ],
+  "kind": "service",
+  "rating": 4.79,
+  "rating_count": "4.5K+",
+  "rate_card": "ac"
+ },
+ {
+  "id": "AC-NOISE",
+  "category": "ac",
+  "name": "AC Noise Reduction Repair",
+  "variants": [
+   {
+    "label": "Split AC",
+    "price": 349
+   },
+   {
+    "label": "Window AC",
+    "price": 349
+   }
+  ],
+  "warranty": {
+   "service_days": null,
+   "parts_days": null,
+   "note": "Same-part warranty only. None if closed under the same noise service."
+  },
+  "adjusted_in_bill": true,
+  "includes": [
+   "Pre-job inspection and a detailed quote"
+  ],
+  "excludes": [],
+  "keep_ready": [
+   "Bucket, water, power point and ladder"
+  ],
+  "synonyms": [
+   "ac noise",
+   "ac making noise",
+   "ac sound",
+   "ac vibration"
+  ],
+  "kind": "repair",
+  "rating": 4.75,
+  "rating_count": "1.3K+",
+  "rate_card": "ac"
+ },
+ {
+  "id": "AC-LEAK",
+  "category": "ac",
+  "name": "AC Water Leakage Repair",
+  "variants": [
+   {
+    "label": "Split AC",
+    "price": 469
+   },
+   {
+    "label": "Window AC",
+    "price": 469
+   }
+  ],
+  "warranty": {
+   "service_days": 30,
+   "parts_days": null,
+   "note": "30 days."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Slope and dust-blockage tests"
+  ],
+  "excludes": [],
+  "keep_ready": [
+   "Bucket, water, power point and ladder"
+  ],
+  "synonyms": [
+   "ac dripping",
+   "ac leaking",
+   "ac water",
+   "water coming from ac"
+  ],
+  "kind": "repair",
+  "rating": 4.81,
+  "rating_count": "7.3K+",
+  "rate_card": "ac"
+ },
+ {
+  "id": "AC-INSTALL",
+  "category": "ac",
+  "name": "AC Installation",
+  "variants": [
+   {
+    "label": "Split AC",
+    "price": 1599
+   },
+   {
+    "label": "Window AC",
+    "price": 1049
+   }
+  ],
+  "warranty": {
+   "service_days": 10,
+   "parts_days": null,
+   "note": "10 days, including flare-nut leakage."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Labour for up to 3 m piping"
+  ],
+  "excludes": [
+   "AC stand, fasteners, core cutting, POP filling and masonry",
+   "Copper pipe labour ₹50 per ft after 10 ft"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "install ac",
+   "new ac",
+   "ac fitting"
+  ],
+  "kind": "install",
+  "rating": 4.56,
+  "rating_count": "17.4K+"
+ },
+ {
+  "id": "AC-UNINSTALL",
+  "category": "ac",
+  "name": "AC Uninstallation",
+  "variants": [
+   {
+    "label": "Split AC",
+    "price": 859
+   },
+   {
+    "label": "Window AC",
+    "price": 669
+   }
+  ],
+  "warranty": {
+   "service_days": 0,
+   "parts_days": null,
+   "note": "No warranty. No accidental-damage cover."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Safe removal of indoor and outdoor units",
+   "Gas leak prevention",
+   "Handover of AC and copper pipe"
+  ],
+  "excludes": [
+   "Masonry and woodwork"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "remove ac",
+   "uninstall ac",
+   "moving house ac",
+   "shift ac"
+  ],
+  "kind": "uninstall",
+  "rating": 4.78,
+  "rating_count": "15.4K+"
+ },
+ {
+  "id": "AC-GAS",
+  "category": "ac",
+  "name": "AC Gas Refill and Check-Up",
+  "variants": [
+   {
+    "label": "Split AC",
+    "price": 2749
+   },
+   {
+    "label": "Window AC",
+    "price": 2749
+   }
+  ],
+  "warranty": {
+   "service_days": 90,
+   "parts_days": null,
+   "note": "90 days on gas charging. Cooling coil and condenser coil are not covered."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Leak test with nitrogen or air",
+   "Leak repair",
+   "Gas charging"
+  ],
+  "excludes": [],
+  "keep_ready": [],
+  "synonyms": [
+   "gas refill",
+   "ac gas"
+  ],
+  "kind": "service",
+  "rating": 4.68,
+  "rating_count": "32.7K+"
+ },
+ {
+  "id": "CL-FURN",
+  "category": "deep_cleaning",
+  "name": "Deep Cleaning, Furnished Apartment",
+  "variants": [
+   {
+    "label": "Essential",
+    "price": 3349
+   },
+   {
+    "label": "Premium",
+    "price": 3839
+   },
+   {
+    "label": "Elite",
+    "price": 4689
+   }
+  ],
+  "warranty": {
+   "service_days": 1,
+   "parts_days": null,
+   "note": "Report any issue within 24 hours and support will help."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Machine floor scrubbing",
+   "Cobweb removal and wall dusting",
+   "Ceiling and fan dusting",
+   "Cabinet and furniture exterior wiping",
+   "Bathroom machine scrubbing and hard-water stain removal",
+   "Kitchen sink, slab and grease removal",
+   "Cupboard interior cleaning (Premium and Elite only, if empty)"
+  ],
+  "excludes": [
+   "Chimney and appliance cleaning (extra, no price available)",
+   "Moving heavy furniture"
+  ],
+  "keep_ready": [
+   "Clear heavy furniture from the area",
+   "Empty the cupboards you want cleaned inside",
+   "Someone at home to give access"
+  ],
+  "synonyms": [
+   "deep cleaning",
+   "house cleaning",
+   "home cleaning",
+   "flat cleaning"
+  ],
+  "kind": "package",
+  "rating": 4.74,
+  "rating_count": "15k bookings near you",
+  "strike": {
+   "Premium": 5509
+  }
+ },
+ {
+  "id": "CL-UNFURN",
+  "category": "deep_cleaning",
+  "name": "Deep Cleaning, Unfurnished Apartment",
+  "variants": [
+   {
+    "label": "Essential",
+    "price": 3059
+   },
+   {
+    "label": "Premium",
+    "price": 3689
+   },
+   {
+    "label": "Post-Interior",
+    "price": 4699
+   }
+  ],
+  "warranty": {
+   "service_days": 1,
+   "parts_days": null,
+   "note": "Report any issue within 24 hours and support will help."
+  },
+  "adjusted_in_bill": false,
+  "includes": [
+   "Everything in the furnished flow plus balcony, doors, windows, mirrors and switchboards",
+   "Post-Interior adds sticker removal, paint and stain removal (best effort) and garbage disposal up to 15 kg"
+  ],
+  "excludes": [
+   "Chimney and appliance cleaning (extra, no price available)",
+   "Moving heavy furniture"
+  ],
+  "keep_ready": [
+   "Clear heavy furniture from the area",
+   "Someone at home to give access"
+  ],
+  "synonyms": [
+   "unfurnished cleaning",
+   "new flat cleaning",
+   "post renovation",
+   "post interior",
+   "after interior"
+  ],
+  "kind": "package",
+  "rating": 4.74,
+  "rating_count": "15k bookings near you",
+  "strike": {
+   "Essential": 4509
+  }
+ },
+ {
+  "id": "CL-POST",
+  "category": "deep_cleaning",
+  "name": "Post-Interior Cleaning by BHK",
+  "variants": [
+   {
+    "label": "1 BHK · 6 hrs",
+    "price": 4699
+   },
+   {
+    "label": "2 BHK · 6 hrs 30 mins",
+    "price": 5699
+   },
+   {
+    "label": "3 BHK · 7 hrs",
+    "price": 7199
+   },
+   {
+    "label": "4 BHK · 7 hrs 30 mins",
+    "price": 9199
+   },
+   {
+    "label": "5 BHK · 8 hrs",
+    "price": 10549
+   }
+  ],
+  "warranty": {
+   "service_days": 1,
+   "parts_days": null,
+   "note": "Report any issue within 24 hours."
+  },
+  "adjusted_in_bill": false,
+  "includes": [],
+  "excludes": [],
+  "keep_ready": [],
+  "synonyms": [
+   "renovation cleaning"
+  ],
+  "kind": "package"
+ },
+ {
+  "id": "CL-VILLA",
+  "category": "deep_cleaning",
+  "name": "Deep Cleaning, Furnished Villa (Essential)",
+  "variants": [
+   {
+    "label": "Under 1,200 sq ft · 5 hrs 20 mins",
+    "price": 4439
+   },
+   {
+    "label": "1,200–2,000 sq ft · 6 hrs",
+    "price": 5779
+   },
+   {
+    "label": "2,000–3,000 sq ft · 8 hrs",
+    "price": 11929
+   },
+   {
+    "label": "3,000–4,000 sq ft · 10 hrs 20 mins",
+    "price": 14879
+   },
+   {
+    "label": "4,000–5,000 sq ft · 11 hrs",
+    "price": 17379
+   },
+   {
+    "label": "5,000–6,000 sq ft · 11 hrs 40 mins",
+    "price": 19879
+   },
+   {
+    "label": "6,000–7,000 sq ft · 12 hrs",
+    "price": 22859
+   }
+  ],
+  "warranty": {
+   "service_days": 1,
+   "parts_days": null,
+   "note": "Report any issue within 24 hours."
+  },
+  "adjusted_in_bill": false,
+  "includes": [],
+  "excludes": [
+   "Premium and Elite villa prices are not available"
+  ],
+  "keep_ready": [],
+  "synonyms": [
+   "villa cleaning",
+   "villa"
+  ],
+  "kind": "package"
+ },
+ {
+  "id": "PL-FLUSH",
+  "category": "plumbing",
+  "name": "Plumbing repair",
+  "variants": [],
+  "warranty": {
+   "note": "Price and title not available"
+  },
+  "adjusted_in_bill": false,
+  "includes": [],
+  "excludes": [],
+  "keep_ready": [],
+  "synonyms": [
+   "plumber",
+   "plumbing",
+   "tap",
+   "flush",
+   "pipe",
+   "drain"
+  ],
+  "kind": "unpriced"
+ }
+]
