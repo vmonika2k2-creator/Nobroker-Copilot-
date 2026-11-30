@@ -14,6 +14,12 @@ from appliances_data import page_data as appliances_page_data
 from ac_data import page_data as ac_page_data
 
 app = Flask(__name__, template_folder="template")
+# --- NoBroker Copilot v2 ---
+import sys as _sys; _sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nobroker_copilot"))
+from backend.flask_bp import bp as _copilot_v2_bp
+app.register_blueprint(_copilot_v2_bp)   # must come before the old /copilot route
+# --- end ---
+
 
 COPILOT_KB_FILE = os.path.join(os.path.dirname(__file__), 'copilot', 'copilot_knowledge_base.md')
 try:
